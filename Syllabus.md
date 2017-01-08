@@ -1,69 +1,193 @@
-IML 300: Reading and Writing the Web
+IML 385: Design Fiction and Speculative Futures
 ===
 
 ### University of Southern California
 ### Media Arts and Practice 
 
-_Fall 2016_     
-_2 units_  
-_Thursdays, August 25 - December 1, 1:00 - 2:50 PM_  
+_Spring 2017_     
+_4 units_  
+_Mondays, January 9 - April 24, 5:00 - 7:50 PM_  
 _SCI L105_  
   
 __Professor:__ _Dr. Rhazes Spell_  
 __Email:__ _rspell {at} usc {dot} edu_   
-__Office Hours:__  _Monday 2:00-3:00PM, Media Arts & Practice office_  
-
-__Student Assistant:__ _Eric Liu_  
-__Email:__ _ericyl {at} usc {dot} edu_   
-__Office Hours:__  _Thursdays, after class by appointment_   
+__Office Hours:__  _Thursday 3:00-4:00 PM, Media Arts & Practice office_  
   
   
+---
 
 ## Introduction
 
-The effect of networked media on contemporary culture easily rivals that of the broadcast radio in the early 20th century and television in the mid-20th century. It can be argued that networked media’s influence surpasses that of television and radio because the computer, the central protagonist in the networked media drama, is a machine of machines. That is, the computer can be made to function like other machines.  
+Defined by Bruce Sterling as __"the deliberate use of diegetic prototypes to suspend disbelief about change,”__ design fiction has become a powerful tool for exploring aspects of contemporary social, cultural, political and ethical life. Through the use of techniques borrowed from literature and cinema, through practices of estrangement and defamiliarization, and through a set of carefully chosen design methods, participants in this class will learn how to use design fiction to create new directions for the future.  
 
-In this introductory course we will take a hands-on, workshop style approach to learning how content is created for and presented through networked media. We will be focusing on 1 form of networked media, The World Wide Web. Through a series of readings, lectures, in class exercises and longer form projects students will learn how the web works, basic web design principles, and how to create content for the web.
+This course focuses on the history and theory of design fiction with special attention to its relationship to critical making. The course includes case studies profiling the work of some of the most provocative theorists and creators of design fiction, as well as hands-on lab time devoted to developing skills in creating physical prototypes and shaping effective design fiction videos.  
+
+As with all MA+P courses, Design Fiction and Speculative Futures integrates theory and practice; students should be prepared to read and discuss actively in class, and to develop skills necessary for completing the assignments. Specifically, students will engage in collaboration, video capture, video editing, basic sound design, fabrication, and object design.  
 
 #### Goals 
 
-At the end of this course you will:
+The goals of the course are:  
+1) to help participants identify, understand and use specific design fiction methodologies;  
+2) to query forms of provocation and speculation and their relationship to contemporary social, cultural, political and ethical life; and  
+3) to develop skills across diverse media in critical making and design fiction.  
 
-* Know modern web authoring technologies and concepts (HTML5, CSS3, DOM and Javascript)
-* Understand the web as a medium for different types of discourse ( information, persuasion, engagement, expression)
-* Have a critical eye for effective web design
-
-#### Objectives
-
-You will accomplish these goals through lectures and exercises covering the following objectives:
-
-* Creating semantic web content with standards compliant styling
-* Critiquing and curating a collection web design exemplars
-* Building interactive web components
-* Conceptualizing, planning and building a small web site.
-
-## Grading
-
-#### Attendance & Participation (20%)
-Attendance in the class is mandatory. If you are unable to attend class please notify in advance and we can make alternative arrangements if necessary. This is an interactive class, not a lecture! As such it is important that you be present (physically and mentally) in class. You will get much more from the class by coming to class prepared and prepared to contribute to the discussion by asking questions, posing solutions and providing insightful critiques.
-
-#### Workshops (40%)
-
-There will be several 5 workshop assignments. Typically these assignments will begin in class during the hands-on tutorial session. You will have to complete these assignments outside of class. The purpose of the in class session is to get you started and to address any initial questions that you have.
-
-#### Final Project (40%)
-
-For the final project you will be conceptualizing, planning, designing and building a small website. In this project the process is as important as the final product. The project timeline is organized with a series of assessed stages to encourage you to follow a good design process. We will be working on the final project and critiquing milestone deliverables in class.
+---
 
 
+## Course Assessments
 
+### Reading Questions / Responses / 5%
+_ / _ weeks
+
+### Design Fiction Exercises 1-3 / 5% each
+#### Exercise #1 /_Due week 3_  
+write a what-if scenario, 500 words, exploring an aspect of the near future;  
+
+￼￼
+#### Exercise #2
+Mis-use or re-use an everyday material to create something new;  
+__Due week 5__.  
+
+#### Exercise #3
+write a design fiction using a character from fiction to explore ethnography;  
+__Due week 6__.  
+
+#### Video Design Fiction / 20% / Due week 7
+Paired Project: Using the videos screened in class and available on the course website as examples, create a video design fiction that demonstrates how a concept or object will – or could – function in the near future. Be attentive to image quality, sound design, narrative coherence and pacing.  
+
+#### Midterm Project / 20% / Week 9
+Individual Presentation Project: Identify 3 themes or concepts from the "Life Cycle of Software Objects" that we are reading in class. Prepare a mind map/concept map for each theme and prepare a 5 minute presentation discussing your ideas.
+
+
+#### Physical Design Prototype / 20% / Due week 11
+Individual Project: Using the workflow explored in class, create an object suitable to the world discussed in class. Include the project visualization materials, scenario and context for an object and be prepared to present it formally in class.
+
+#### Final Project / 20% / Proposal Due Week 12 / Presented Week 15
+Team Project: Response to "Life Cycle of Software Objects". The final project can either be a video or physical prototype, or another previously discussed artifact. 
+
+---
+
+
+## Schedule 
+
+__Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.__
+
+
+## Weekly Schedule
+
+
+### Week 1 (1/9) Introduction to Design Fiction, Critical Design and Speculative Design
+
+A look at the past in design fiction, beginning with Futurism (Archigram and Superstudio), as well as the present and future.  
+
+Anthony Dunne and Fiona Raby, Speculative Everything: Design, Fiction and Social Dreaming, Chapters 1-4.
+
+__Details:__ [Week 1 Notes](https://github.com/trojanmediaart/wiki/Week-1-Notes)
+   
+
+### Week 2: (1/16) -- NO CLASS - MARTIN LUTHER KING'S BIRTHDAY
+
+Design Fiction, Diegetic Prototypes, Disrupting Conventions and Starting Conversations
+
+Reading:
+D. Hales, “Design Fictions: An Introduction and Provisional Taxonomy,” Digital Creativity, 24:1, 1-10, 2013.  
+
+Julian Bleecker, “Design Fiction: A Short Essay on Design, Science, Fact and Fiction,” Near Future Laboratory, 2009.  
+
+Julian Bleecker, “Design Fiction: From Props to Prototypes,” Negotiating Futures / Design Fictions, Swiss Design Network 2011, Basel.  
+
+Julian Bleecker and Nicholas Nova, Asynchronicity: Design Fictions for Asynchronous Urban Computing. The Architectural League of New York, 2009.  
+
+
+### Week 3: (1/23) Speculative Everything: The Work of Anthony Dunne and Fiona Raby
+
+View 10 of the videos listed above; take notes and be prepared to discuss.  
+
+Anthony Dunne and Fiona Raby, Speculative Everything: Design, Fiction and Social Dreaming, Chapters 1-5.
+
+### Week 4: (1/30) Technique Toolbox
+Sketching, models, mock-ups and mood boards for design fiction.  
+
+Noah Raford, “On Glass & Mud: A Critique of Corporate Design Fiction,” blog post, February 2012.  
+
+Noah Raford, “Three Good Examples of Design Fiction,” blog post, February 2012.  
+
+### Week 5: (2/6) Video and Narrative as Tools for Design Fiction  
+Reading:  
+Timo Arnall and E. S. Martinussen, “Depth of Field: Discursive Design Research Through Film,” FORMakademisk, 3(1), 2010.
+
+### Week 6: (2/13) Design Fiction: Praxis and Poetics
+Steps in the design fiction creative process: writing, what-if scenarios, developing the rules and prototyping a world.  
+
+Reading:  
+Thomas Markussen and Eva Knutz, “The Poetics of Design Fiction,” proceedings of the 6th International Conference on Designing Pleasurable Products and Interfaces, pages 231-240, 2013.
+
+### Week 7: (2/20) -- NO CLASS - PRESIDENT'S DAY
+Pastiche Scenarios  
+
+Drawing on the work of Blythe and Wright, this session explores the use of characters from novels in order to study user experience.
+
+Reading:  
+Blythe, M. and Wright, P. Pastiche scenarios: Fiction as a resource for user centred design
+
+### Week 8: (2/27) Science Fiction and Steampunk as Design Fiction
+Steampunk, defined as a reimagining of the present’s technology through an idealized vision of the past, offers yet another means of understanding past and present culture and technology.  
+
+Reading:  
+David Kirby, "The Future Is Now: Hollywood Science Consultants, Diegetic Prototypes and the Role of Cinematic Narratives in Generating Real-World Technological Development," Social Studies of Science, 40(1): 41-70, 2009.  
+
+Noah Raford, “From Design to Experiential Futures,” The Future of Futures: The Association of Professional Futurists, 2009.  
+
+Nathan Shedroff and C. Noessel, “Introduction,” Make It So: Interaction Design Lessons from Science Fiction, San Francisco: Rosenfeld, 2012.  
+
+### Week 9: (3/6) Design Fiction and Ethnography
+Reading:  
+Laura Forlano, “Ethnographies From the Future: What Can Ethnographers Learn From Science Fiction and Speculative Design?” Ethnography Matters, 2013.  
+
+Anne Galloway, “Towards Fantastic Ethnography and Speculative Design,” Ethnography Matters, 2013.  
+
+[Towards Fantastic Ethnography and Speculative Design](http://ethnographymatters.net/blog/2013/09/17/towards-fantastic-ethnography-
+and-speculative-design/)  
+
+J. Auger, “Speculative Design: Crafting the Speculation,” Digit. Creat., vol. 24, no. 1, pp. 11-35, 2013.  
+
+J. Auger, “Alternative Presents and Speculative Futures: Designing Fictions Through the Extrapolation and Evasion of Product Lineages,” Negotiating Futures / Design Fictions, Swiss Design Network 2011, Basel, 2013.
+
+### (3/13) -- NO CLASS - SPRING BREAK
+
+### Week 10: (3/20) Design Fiction and the Political: The Work of Carl DiSalvo and Tactical Media
+Reading:  
+Carl DiSalvo, “Introduction,” Adversarial Design, The MIT Press, 2012.  
+
+Carl DiSalvo, “Spectacles and Tropes: Speculative Design and Contemporary Food Cultures,” The Fibreculture Journal(20), 2012.  
+￼￼
+Rita Raley, “Introduction,” Tactical Media, University of Minnesota Press, 2008. -available online via USC Library  
+
+### Week 11: (3/27) Design Fiction, Biopolitics and Genetic Engineering
+Agatha Haines’ Transfiguration (2013) explores designer babies...
+
+### Week 12: (4/3) Design Fiction and the Geopolitical:
+Case Studies of Liam Young and Lucy McRae  
+
+Julian Oliver’s Transparency Grenade (2012) explores the notion of data and its role as a weapon.
+
+
+### Week 13: (4/10) Lab Working Session
+Reading:  
+
+[Matthew Ward, “Design Fiction as Pedagogic Practice: Towards a Fictionally Biased Design Education, Medium, 2013.](https://medium.com/@matthewward/design-fiction-as-pedagogic-practice-9b1fbba7ae2b)  
+
+[Nicholas Weidinger, “Video Game as Design Fiction,” Near Future Blog, March 2012.](http://member.iftf.org/node/4130)
+
+### Week 14: (4/17)
+
+### Week 15: (4/24)
+
+---
 
 ## Policies
 
 ### Late Handins
-
-Late assignments are not acceptable without prior consent from the instructor. Late assignments will be docked one letter grade per day. Assignments that are more than 3 days late will not be accepted and will not receive credit.
-
 
 ### Fair Use and Citation Guidelines
 
@@ -112,141 +236,3 @@ professional-level software used in the IML curriculum. Further details are
 available on the course wiki.
 
 
-## Schedule 
-
-###Overview
-
-The course will be divided into 3, approximately 5 week, modules.  Module 1, Introduction to HTML and CSS and Module 2, Introduction to Procedural Thinking through Javascript build on one another for the final module in which you will be building a mini-website.
-
-Each class session will consist of a lecture and a workshop. Lectures will typically discuss the previous reading assignment (when applicable) and introduce new theory and techniques. The workshop will typically give you hands-on experience with the new ideas presented in the lecture. Typically the workshops will either directly dove-tail into the homework assignment or provide you with basic skills that will be expanded through the homework assignment. Given the limited amount of class face-time you will be required to spend time outside of class supplementing your in class training.
-
-## Weekly Schedule
-
-Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.    
-
-### MODULE 1: HTML & CSS
-
-### Week 1 (8/25): Course Intro, What is the web? 
-
-* Review course
-* What exactly is a URL
-* Web page dissection
-
-__Details:__ [Week 1 Notes](https://github.com/trojanmediaart/wiki/Week-1-Notes)
-   
-
-### Week 2: (9/1) HTML 101
-
-* Effective design principles of HTML
-* How are documents modeled in HTML
-* Introduction to HTMlL Tags
-
-### Week 3: (9/8) HTML 102; CSS 101
-
-* HTML attributes
-* Introduction to CSS
-* CSS and the DOM (CSS Selectors part 1)
-
-
-
-### Week 4: (9/15)  HTML 102; CSS 102
-
-* Semantic HTML
-* CSS Selectors part 2
-* Organizing information
-* Introduction to wireframes
-
-
-
-### Week 5: (9/22) HTML 103; CSS 103
-
-* Semantic HTML continued
-* Advanced CSS (CSS3 animation, CSS shapes)
-
------
-
-### MODULE 2: PROGRAMMING & PROCEDURAL LITERACY
-
-### Week 6: (9/29) Introduction to Procedural Thinking
-
-* Flowcharts
-* Logic
-* Variables
-
-### Week 7: (10/6) Procedural Thinking; Javascript 101 
-
-* Logic and Flow Charts part 2
-* Javascript variables and functions
-
-### Week 8: (10/13) Javascript 101; Introduction to jQuery
-
-* Javascript Arrays
-* jQuery + DOM vs. CSS/HTML + DOM
-
-### Week 9: (10/20) Javascript 101; Introduction to jQuery
-
-* Javascript arrays continued
-* Javascript objects
-* Javascript events
-* jQuery continued
-
-### Week 10: (10/27) jQuery and jQuery Plugins Intro
-
-* jQuery animation 
-* jQuery plugin introduction
-
------
-
-### MODULE 3: WEB PROJECTS
-
-### Week 11: (11/3) Project Brief; Introduction to Project management
-
-* Introducing the final project
-* Introduction to design research
-* Semester flashback and review
-
-### Week 12: (11/10) Design Project Management
-
-* Trello and Kanban project management
-* Review band line-up
-
-### Week 13: (11/17) Project planning, design, and implementation
-
-* Final project plan critique
-* Studio time
-
-### NO CLASS November 24: Thanksgiving Holiday 
-
-### Week 14: (12/1) Final Project
-
-* WIP review
-
-### Finals Week, Date TBD
-
-* Final presentations
-
-## Tools
-
-The tools that we will be using in class are notated below. Alternative tools are also listed by type if you would like to use something different. 
-
-#### Editors
-
-* [Brackets](http://brackets.io) __used in class__   
-	* [Emmet Plugin for brackets](https://github.com/emmetio/brackets-emmet)
-* [Atom](http://atom.io)
-* [Sublime](http://sublimetext.com)
-
-#### Browsers
-
-* [Chrome](https://www.google.com/chrome/browser/desktop/index.html) __used in class__
-* [Safari](https://support.apple.com/downloads/safari)
-* [Firefox](https://www.mozilla.org/en-US/firefox/new/)
-
-#### File Transfer
-
-* [Cyberduck](http://cyberduck.io) Mac __used in class__
-* [Filezilla](https://filezilla-project.org/) WIN
-
-#### Chrome Plugins
-
-* [Page Ruler](https://chrome.google.com/webstore/detail/page-ruler/jlpkojjdgbllmedoapgfodplfhcbnbpn)
