@@ -68,12 +68,9 @@ Team Project: Response to "Life Cycle of Software Objects". The final project ca
 ---
 
 
-## Schedule 
+## Weekly Schedule 
 
 __Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.__
-
-
-## Weekly Schedule
 
 
 ### Week 1 (1/9) Introduction to Design Fiction, Critical Design and Speculative Design

@@ -1,26 +1,29 @@
-IML 300: Reading and Writing the Web
+IML 385: Design Fiction and Speculative Futures
 ===
 
 ### University of Southern California
 ### Media Arts and Practice 
 
-_Fall 2016_     
-_2 units_  
-_Thursdays, August 25 - December 1, 1:00 - 2:50 PM_  
+_Spring 2017_     
+_4 units_  
+_Mondays, January 9 - April 24, 5:00 - 7:50 PM_  
 _SCI L105_  
   
 __Professor:__ _Dr. Rhazes Spell_  
-__Email:__ rspell {at} usc {dot} edu   
-__Office Hours:__    
-
-
+__Email:__ _rspell {at} usc {dot} edu_   
+__Office Hours:__  _Thursday 3:00-4:00 PM, Media Arts & Practice office_  
+  
+  
+---
 
 ## Introduction
 
-The effect of networked media on contemporary culture easily rivals that of the broadcast radio in the early 20th century and television in the mid-20th century. It can be argued that networked media’s influence surpasses that of television and radio because the computer, the central protagonist in the networked media drama, is a machine of machines. That is, the computer can be made to function like other machines.  
+Defined by Bruce Sterling as __"the deliberate use of diegetic prototypes to suspend disbelief about change,”__ design fiction has become a powerful tool for exploring aspects of contemporary social, cultural, political and ethical life. Through the use of techniques borrowed from literature and cinema, through practices of estrangement and defamiliarization, and through a set of carefully chosen design methods, participants in this class will learn how to use design fiction to create new directions for the future.  
 
-In this introductory course we will take a hands-on, workshop style approach to learning how content is created for and presented through networked media. We will be focusing on 1 form of networked media, The World Wide Web. Through a series of readings, lectures, in class exercises and longer form projects students will learn how the web works, basic web design principles, and how to create content for the web.
+This course focuses on the history and theory of design fiction with special attention to its relationship to critical making. The course includes case studies profiling the work of some of the most provocative theorists and creators of design fiction, as well as hands-on lab time devoted to developing skills in creating physical prototypes and shaping effective design fiction videos.  
+
+As with all MA+P courses, Design Fiction and Speculative Futures integrates theory and practice; students should be prepared to read and discuss actively in class, and to develop skills necessary for completing the assignments. Specifically, students will engage in collaboration, video capture, video editing, basic sound design, fabrication, and object design.  
 
 ## Quick Links
-* [Syllabus](https://github.com/trojanmediaarts/iml300/wiki/Syllabus)  
-* [Schedule](https://github.com/trojanmediaarts/iml300/wiki/Syllabus#weekly-schedule)  
+* [Syllabus](https://github.com/trojanmediaarts/iml385/wiki/Syllabus)  
+* [Schedule](https://github.com/trojanmediaarts/iml385/wiki/Syllabus#weekly-schedule)  
