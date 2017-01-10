@@ -72,17 +72,12 @@ _Note I may make changes to the content of the class during the semester to impr
 ### Week 1 (1/9) 
 #### Introduction to Design Fiction, Critical Design and Speculative Design
 
-A look at the past in design fiction, beginning with Futurism (Archigram and Superstudio), as well as the present and future.  
-
 * Do the reading for Week 2 and Week 3.
-* Begin the [Lifecycle of Objects](http://subterraneanpress.com/magazine/fall_2010/fiction_the_lifecycle_of_software_objects_by_ted_chiang/)
-
-
-__Details:__ [Week 1 Notes](https://github.com/trojanmediaart/wiki/Week-1-Notes)
+* Begin the [Lifecycle of Objects](http://subterraneanpress.com/magazine/fall_2010/fiction_the_lifecycle_of_software_objects_by_ted_chiang/)  
    
-
 ### Week 2: (1/16) -- NO CLASS - MARTIN LUTHER KING'S BIRTHDAY
 
+A look at the past in design fiction, beginning with Futurism (Archigram and Superstudio), as well as the present and future.  
 Design Fiction, Diegetic Prototypes, Disrupting Conventions and Starting Conversations
 
 Reading:
