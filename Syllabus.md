@@ -70,14 +70,17 @@ Team Project: Response to "Life Cycle of Software Objects". The final project ca
 
 ## Weekly Schedule 
 
-__Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects.__
+_Note I may make changes to the content of the class during the semester to improve your learning experience. Therefore, you should always reference the most recent schedule details on the course wiki for assignment expectations and lecture subjects._
 
 
-### Week 1 (1/9) Introduction to Design Fiction, Critical Design and Speculative Design
+### Week 1 (1/9) 
+#### Introduction to Design Fiction, Critical Design and Speculative Design
 
 A look at the past in design fiction, beginning with Futurism (Archigram and Superstudio), as well as the present and future.  
 
-Anthony Dunne and Fiona Raby, Speculative Everything: Design, Fiction and Social Dreaming, Chapters 1-4.
+* Do the reading for Week 2 and Week 3.
+* Begin the [Lifecycle of Objects](http://subterraneanpress.com/magazine/fall_2010/fiction_the_lifecycle_of_software_objects_by_ted_chiang/)
+
 
 __Details:__ [Week 1 Notes](https://github.com/trojanmediaart/wiki/Week-1-Notes)
    
@@ -89,11 +92,13 @@ Design Fiction, Diegetic Prototypes, Disrupting Conventions and Starting Convers
 Reading:
 D. Hales, “Design Fictions: An Introduction and Provisional Taxonomy,” Digital Creativity, 24:1, 1-10, 2013.  
 
-Julian Bleecker, “Design Fiction: A Short Essay on Design, Science, Fact and Fiction,” Near Future Laboratory, 2009.  
-
 Julian Bleecker, “Design Fiction: From Props to Prototypes,” Negotiating Futures / Design Fictions, Swiss Design Network 2011, Basel.  
 
 Julian Bleecker and Nicholas Nova, Asynchronicity: Design Fictions for Asynchronous Urban Computing. The Architectural League of New York, 2009.  
+
+##### extra reading
+
+[Julian Bleecker, “Design Fiction: A Short Essay on Design, Science, Fact and Fiction,” Near Future Laboratory, 2009.](http://blog.nearfuturelaboratory.com/2009/03/17/design-fiction-a-short-essay-on-design-science-fact-and-fiction/)
 
 
 ### Week 3: (1/23) Speculative Everything: The Work of Anthony Dunne and Fiona Raby

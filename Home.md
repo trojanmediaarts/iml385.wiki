@@ -27,3 +27,4 @@ As with all MA+P courses, Design Fiction and Speculative Futures integrates theo
 ## Quick Links
 * [Syllabus](https://github.com/trojanmediaarts/iml385/wiki/Syllabus)  
 * [Schedule](https://github.com/trojanmediaarts/iml385/wiki/Syllabus#weekly-schedule)  
+* [MAP Wiki](https://mapwiki.sca.usc.edu/wiki/projects/iml385designfictionandspeculativefuturesspring2017section37427/IML_385_Design_Fiction_and_Speculative_Futures_Spring_2017_Section_37427_.html)
