@@ -42,22 +42,18 @@ _ / _ weeks
 ### Design Fiction Exercises 1-3 / 5% each
 #### Exercise #1 /_Due week 3_  
 write a what-if scenario, 500 words, exploring an aspect of the near future;  
-
 ￼￼
-#### Exercise #2
+#### Exercise #2 / _Due week 5_
 Mis-use or re-use an everyday material to create something new;  
-__Due week 5__.  
 
-#### Exercise #3
+#### Exercise #3 / _Due week 6_
 write a design fiction using a character from fiction to explore ethnography;  
-__Due week 6__.  
 
-#### Video Design Fiction / 20% / Due week 7
+#### Video Design Fiction / 20% / _Due week 7_
 Paired Project: Using the videos screened in class and available on the course website as examples, create a video design fiction that demonstrates how a concept or object will – or could – function in the near future. Be attentive to image quality, sound design, narrative coherence and pacing.  
 
 #### Midterm Project / 20% / Week 9
 Individual Presentation Project: Identify 3 themes or concepts from the "Life Cycle of Software Objects" that we are reading in class. Prepare a mind map/concept map for each theme and prepare a 5 minute presentation discussing your ideas.
-
 
 #### Physical Design Prototype / 20% / Due week 11
 Individual Project: Using the workflow explored in class, create an object suitable to the world discussed in class. Include the project visualization materials, scenario and context for an object and be prepared to present it formally in class.
