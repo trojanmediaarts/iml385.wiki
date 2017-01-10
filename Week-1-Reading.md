@@ -2,7 +2,7 @@
 Week 1 Reading
 ====
 
-**Your reading questions are due by 8:00AM the day of class.**
+**Your reading questions are due by 12:00PM on Sunday.**
 
 ### Questions
 Post 3 questions per reading. 
