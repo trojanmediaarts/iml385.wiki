@@ -37,12 +37,12 @@ The goals of the course are:
 ## Course Assessments
 
 ### Reading Questions / Responses / 5%
-_ / _ weeks
+(you are allowed to miss 2 weeks)
 
 ### Design Fiction Exercises 1-3 / 5% each
-#### Exercise #1 /_Due week 3_  
-write a what-if scenario, 500 words, exploring an aspect of the near future;  
-￼￼
+#### Exercise #1 /_Due week 3_   
+write a what-if scenario, 500 words, exploring an aspect of the near future;   
+￼￼  
 #### Exercise #2 / _Due week 5_
 Mis-use or re-use an everyday material to create something new;  
 
