@@ -37,6 +37,7 @@ The goals of the course are:
 ## Course Assessments
 
 ### Reading Questions / Responses / 5%
+**Your reading questions are due by 12:00PM on Sunday.**
 (you are allowed to miss 2 weeks)
 
 ### Design Fiction Exercises 1-3 / 5% each
