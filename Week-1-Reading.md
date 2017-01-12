@@ -2,11 +2,19 @@
 Week 1 Reading
 ====
 
-**Your reading questions are due by 12:00PM on Sunday.**
+The Response pages per Reading are linked here:
+
+1. [[Speculative Everything Chapter 1 | Reading02 Speculative Everything Chapter 1]]
+2. [[Speculative Everything Chapter 2 | Reading02 Speculative Everything Chapter 2]]
+3. [[Speculative Everything Chapter 5 | Reading02 Speculative Everything Chapter 5]]
+4. [[Speculative Everything Chapter 7 | Reading02 Speculative Everything Chapter 7]]
+
+**Your reading questions are due by 12:00PM on Sunday, January 29.**
 
 ### Questions
 Post 3 questions per reading. 
-Copy and paste the text from [here](https://gist.github.com/trojanmediaarts/80d8482c0cbde97de2909b2b5b8dd767) at the end of this document.  Be sure to click __Save Page__ when you are finished.
+
+Copy and paste the text from [here](https://gist.github.com/trojanmediaarts/80d8482c0cbde97de2909b2b5b8dd767) at the end of this document.  Be sure to click __Save Page__ when you are finished.  
 
 **N.B**  
 > * *1. Enter your responses add the end of this document.  
