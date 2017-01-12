@@ -1,7 +1,7 @@
 
 ## Article  
 
-* [BLEECKER - Design Fiction Props and Prototypes](https://dl.dropboxusercontent.com/u/4755580/iml385/week01/BLEECKER_J%20-%20DesignFiction-PropsAndPrototypes.pdf)  
+* [Speculative Everything Chp 7](https://www.dropbox.com/s/zspovzhgcgdc5r2/SpecEverything_ch7.pdf?dl=0)   
 
 ### Questions
 Post 3 questions below. Try to formulate probing questions that will prompt discussions which allow us to explore the connections and implications of the reading. Also, feel free to write questions about unclear concepts or terminology.  
