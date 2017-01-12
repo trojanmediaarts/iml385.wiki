@@ -5,5 +5,5 @@
 * List the videos that you chose to screen on this page [[Week 3 Videos Watched List]]
 
 ## Screening List
-__coming__
+_coming_
 
