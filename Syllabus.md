@@ -95,9 +95,12 @@ Julian Bleecker and Nicholas Nova, Asynchronicity: Design Fictions for Asynchron
 
 ### Week 3: (1/23) Speculative Everything: The Work of Anthony Dunne and Fiona Raby
 
-View 10 of the videos listed above; take notes and be prepared to discuss.  
+Anthony Dunne and Fiona Raby, Speculative Everything: Design, Fiction and Social Dreaming, Chapters 1,2,5 and 7.
 
-Anthony Dunne and Fiona Raby, Speculative Everything: Design, Fiction and Social Dreaming, Chapters 1-5.
+View 10 of the videos listed here: [[Video Screening]];  
+* Post a note with your Github ID and the 10 items you watched here [[Week 3 Videos Watched List]];  
+* take notes and be prepared to discuss.  
+
 
 ### Week 4: (1/30) Technique Toolbox
 Sketching, models, mock-ups and mood boards for design fiction.  
