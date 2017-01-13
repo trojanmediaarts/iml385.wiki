@@ -6,15 +6,15 @@
 
 ## Screening List
 
-* [Videos by Timo Arnall](http://www.elasticspace.com/films)  
+* [Videos by Timo Arnall](http://www.elasticspace.com/films)
 
-* [Productivity Future Vision | Microsoft | 2015](https://www.youtube.com/watch?v=w-tFdreZB94)  
+* [Productivity Future Vision | Microsoft | 2015](https://www.youtube.com/watch?v=w-tFdreZB94)
 
-* [Microsoft Future Vision Channel](https://www.youtube.com/playlist?list=PL2B8C6AB94E8259C6)  
+* [Microsoft Future Vision Channel](https://www.youtube.com/playlist?list=PL2B8C6AB94E8259C6)
 
-* [Google Glass | 2013](https://www.youtube.com/watch?v=o-qjhU6PB5U)  
+* [Google Glass | 2013](https://www.youtube.com/watch?v=o-qjhU6PB5U)
 
-* [Google Cardboard Plastic](https://www.youtube.com/watch?v=VkOuShXpoKc)  
+* [Google Cardboard Plastic](https://www.youtube.com/watch?v=VkOuShXpoKc)
 ￼￼￼￼￼￼￼
 * [Telecommunications in the 1990s | Post Office | 1969](https://www.youtube.com/watch?v=_FlvwC1dkzc)
 
@@ -38,9 +38,12 @@
 
 * [Dunne and Raby | Technological Dream Series Number One: Robots](http://vimeo.com/2611597)
 
-* Minority Report | Steven Spielberg | 2001  
-* Children of Men | Alfonso Cuaron | 2006  
-* Her | Spike Jonze 2013  
-* Be Right Back (Black Mirror) | 2013  
+* Minority Report | Steven Spielberg | 2001
+
+* Children of Men | Alfonso Cuaron | 2006
+
+* Her | Spike Jonze | 2013
+
+* Be Right Back (Black Mirror) | 2013
 
 
