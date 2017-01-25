@@ -11,3 +11,8 @@
 * [[Assignment | Week 1 Assignment]]  
 
 * [[Readings & Responses | Week 1 Reading]]
+
+*Week 2*
+* [[Assignment | Week 2 Assignment]]  
+
+* [[Readings & Responses | Week 2 Reading]]
