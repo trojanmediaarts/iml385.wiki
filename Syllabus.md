@@ -42,8 +42,8 @@ The goals of the course are:
 
 ### Design Fiction Exercises 1-3 / 5% each
 #### Exercise #1 /_Due week 3_   
-write a what-if scenario, 500 words, exploring an aspect of the near future;   
-prepare a pecha kucha style presentation to present your scenario with 5 slides and 20 seconds per slide.  
+* write a what-if scenario, 500 words, exploring an aspect of the near future;   
+* prepare a pecha kucha style presentation to present your scenario with 5 slides and 20 seconds per slide.  
 ￼￼  
 #### Exercise #2 / _Due week 5_
 Mis-use or re-use an everyday material to create something new;  
