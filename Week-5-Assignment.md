@@ -1,6 +1,6 @@
 ## 1. Emoji / Semiotic Design challenge
 
-Extending the work that you did in your groups in class design an Emoji and signage for at least 1 of your groups memories. Be prepared to present your emoji and your sign in class next week.  Your image may be presented in any form that your group chooses.  
+Extending the work that you did in your groups in class design an Emoji and signage for at least 1 of your group's memories. Be prepared to present your emoji and your sign in class next week.  Your image may be presented in any form that your group chooses.  
 
 For the emoji define the following (based on the unicode emoji [proposal application](http://unicode.org/emoji/selection.html)). You may want to look at a sample application to see how others have contextualized their emoji proposals. You can find these at the above link: 
 
