@@ -112,13 +112,13 @@ Noah Raford, “Three Good Examples of Design Fiction,” blog post, February 20
 
 ### Week 5: (2/6) Video and Narrative as Tools for Design Fiction  
 Reading:  
-Timo Arnall and E. S. Martinussen, “Depth of Field: Discursive Design Research Through Film,” FORMakademisk, 3(1), 2010.
+Timo Arnall and E. S. Martinussen, “[Depth of Field: Discursive Design Research Through Film](https://www.dropbox.com/s/hcgp82097te31ij/Discursive%20Design%20Research%20Through%20Film%20-%20HW%20prompt.pdf?dl=0),” FORMakademisk, 3(1), 2010.
 
 ### Week 6: (2/13) Design Fiction: Praxis and Poetics
 Steps in the design fiction creative process: writing, what-if scenarios, developing the rules and prototyping a world.  
 
 Reading:  
-Thomas Markussen and Eva Knutz, “The Poetics of Design Fiction,” proceedings of the 6th International Conference on Designing Pleasurable Products and Interfaces, pages 231-240, 2013.
+Thomas Markussen and Eva Knutz, “[The Poetics of Design Fiction](https://www.dropbox.com/s/jwcgzt4oqc4kd3d/PoeticsDesignFiction.pdf?dl=0),” proceedings of the 6th International Conference on Designing Pleasurable Products and Interfaces, pages 231-240, 2013.
 
 ### Week 7: (2/20) -- NO CLASS - PRESIDENT'S DAY
 Pastiche Scenarios  
