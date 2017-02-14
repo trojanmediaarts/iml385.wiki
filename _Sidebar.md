@@ -17,8 +17,10 @@
 
 * [[Readings & Responses | Week 2 Reading]]
 
-
 *Week 5*
 * [[Assignment | Week 5 Assignment]]  
 
-* [[Readings & Responses | Week 5 Reading]]
+*Week 6*
+* [[Assignment | Week 6 Assignment]]  
+
+
