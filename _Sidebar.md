@@ -23,4 +23,6 @@
 *Week 6*
 * [[Assignment | Week 6 Assignment]]  
 
+*Week 8*
+* [[Assignment | Week 8 Assignment]]
 
