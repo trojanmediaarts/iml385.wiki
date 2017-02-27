@@ -9,4 +9,5 @@
 
 ## Assignment
 
-Do the Exercise #4 and the Midterm Assignment for 
+* Do the Exercise #3 for next week.  Please email your narratives to the class by noon on Monday.  
+* Do the Midterm assignment for March 20th.  Be prepared to present in class.  
