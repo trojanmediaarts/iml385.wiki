@@ -28,4 +28,7 @@ The product that you hand-in will depend on the type of output that you are prod
 Prepare a 10-15 minute presentation of your project and be prepared to defend your concept, design decisions and process. All members of the team are expected to present work and all members of the class are expected to participate in the critique discussion.
 
 
+#### Project Write-up
+Write an artist statement that summarizes the concept, output and its relationship to the text. The write-up should provide insight into your response and not simply summarize what is obvious to the casual observer.
+
 
